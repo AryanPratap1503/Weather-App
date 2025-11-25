@@ -1,0 +1,111 @@
+/* ---------- MAIN HORIZONTAL LAYOUT ---------- */
+
+.main-container {
+    width: 90%;
+    max-width: 1300px;
+    height: 90vh;
+    display: flex;
+    gap: 30px;
+    padding: 25px;
+    margin: auto;
+    margin-top: 20px;
+
+    background: rgba(17, 172, 219, 0.25);
+    backdrop-filter: blur(15px);
+    border-radius: 22px;
+    box-shadow: 0px 0px 25px rgba(43, 42, 42, 0.45);
+
+    overflow: hidden;
+}
+
+/* ---------- LEFT PANEL ---------- */
+
+.left-panel {
+    width: 32%;
+    padding: 10px 15px;
+    overflow-y: auto;
+}
+
+.left-panel h2.title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.left-panel .subtitle {
+    font-size: 18px;    /* smaller text */
+    font-weight: 400;   /* lighter weight */
+    opacity: 0.8;       /* slightly dimmed */
+}
+.left-panel button, 
+.left-panel input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+}
+
+.left-panel button {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.left-panel button:hover {
+    background: #0056b3;
+}
+
+/* History box */
+
+.history-box {
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.681);
+    padding: 12px;
+    border-radius: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* ---------- RIGHT PANEL ---------- */
+
+.right-panel {
+    width: 68%;
+    padding: 10px 20px;
+    overflow-y: auto;
+}
+
+/* Weather & AQI boxes */
+
+#result, #aqi-box {
+    margin-top: 15px;
+    background: rgba(64, 107, 142, 0.682);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(5, 27, 88, 0.612);
+}
+
+/* ---------- FORECAST SECTION ---------- */
+
+.forecast-title {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.forecast-container {
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.forecast-card {
+    background: rgba(255,255,255,0.45);
+    padding: 12px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+

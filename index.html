@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App
+    </title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Weather Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.9/css/weather-icons.min.css">
+</head>
+<body>
+
+    <!-- Animated Background & Overlays -->
+    <div id="background"></div>
+    <div id="overlay"></div>
+
+    <!-- Main Horizontal Container -->
+    <div class="main-container glass">
+
+        <!-- LEFT PANEL -->
+        <div class="left-panel">
+            <h2 class="title">WEATHER APP
+                <div>
+                    <span class="subtitle">by Aryan</span></div>
+            </h2>
+
+            <button id="loc-btn" onclick="getLocationWeather()">Use My Location</button>
+
+            <input type="text" id="city" placeholder="Enter city name">
+
+            <button onclick="getWeather()">Get Weather</button>
+
+            <h3>Search History</h3>
+            <div id="history" class="history-box"></div>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+
+            <div id="result"></div>
+
+            <div id="aqi-box" class="aqi-box"></div>
+
+            <h3 class="forecast-title">5-Day Forecast</h3>
+            <div id="forecast" class="forecast-container"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
